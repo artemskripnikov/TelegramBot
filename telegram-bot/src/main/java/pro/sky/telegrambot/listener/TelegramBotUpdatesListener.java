@@ -1,5 +1,6 @@
 package pro.sky.telegrambot.listener;
 
+import pro.sky.telegrambot.configuration.TelegramBotConfiguration;
 import com.pengrad.telegrambot.TelegramBot;
 import com.pengrad.telegrambot.UpdatesListener;
 import com.pengrad.telegrambot.model.Update;
@@ -52,6 +53,8 @@ public class TelegramBotUpdatesListener implements UpdatesListener {
 
                 if ("/start".equals(messageText)) {
                     sendWelcomeMessage(chatId);
+                } else {
+                    processReminderMessage(chatId, messageText);
                 }
             }
         });

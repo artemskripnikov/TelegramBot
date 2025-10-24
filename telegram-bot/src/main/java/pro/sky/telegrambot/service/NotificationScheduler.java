@@ -1,5 +1,6 @@
 package pro.sky.telegrambot.service;
 
+import pro.sky.telegrambot.configuration.TelegramBotConfiguration;
 import com.pengrad.telegrambot.TelegramBot;
 import com.pengrad.telegrambot.request.SendMessage;
 import org.slf4j.Logger;

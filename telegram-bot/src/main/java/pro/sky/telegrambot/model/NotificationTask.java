@@ -23,6 +23,9 @@ public class NotificationTask {
     @Column(name = "created_at")
     private LocalDateTime createdAt;
 
+    public NotificationTask() {
+    }
+
     public NotificationTask(Long chatId, String messageText, LocalDateTime notificationDateTime) {
         this.chatId = chatId;
         this.messageText = messageText;
